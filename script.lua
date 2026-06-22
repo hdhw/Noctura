@@ -509,17 +509,14 @@ if isSupported then
 								grabbedBlocks[blockName] = true
 								print("Grabbed: " .. blockName)
 							end
-							task.wait(0.1)
 
 							if autoGrabbingLuckyBlocks then
 								teleportToBase()
-								task.wait(0.05)
 							end
 							break
 						end
 					end
 
-					task.wait(1)
 				end
 			end)
 		else
